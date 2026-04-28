@@ -32,6 +32,7 @@ The project is organized into two main parts:
    ```
    git clone https://github.com/username/rapidrepair.git
    cd rapidrepair
+   
    ```
 
 2. Install backend dependencies:
